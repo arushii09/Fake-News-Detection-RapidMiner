@@ -12,7 +12,7 @@ headlines using Altair RapidMiner AI Studio.
 | Decision Tree | 84.27% |
 
 
-<img width="1163" height="214" alt="Screenshot 2026-04-13 185542" src="https://github.com/user-attachments/assets/364906c6-1c0e-42fc-b6c1-ba32e8a7ef70" />
+<img width="1163" height="214" alt="Screenshot 2026-04-13 185542" src="https://github.com/user-attachments/assets/364906c6-1c0e-42fc-b6c1-ba32e8a7ef70" /> <br>
 
 <img width="1184" height="250" alt="Screenshot 2026-04-13 184335" src="https://github.com/user-attachments/assets/fc2b639f-fb49-4fd4-945a-5c0878d67081" />
 
