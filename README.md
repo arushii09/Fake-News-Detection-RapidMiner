@@ -37,5 +37,4 @@ ISOT Fake News Dataset — Kaggle
 - Jupyter Notebook
 - ISOT Fake News Dataset (Kaggle)
 
-## Demo Video
-[YouTube Link here]
+
