@@ -37,4 +37,9 @@ ISOT Fake News Dataset — Kaggle
 - Jupyter Notebook
 - ISOT Fake News Dataset (Kaggle)
 
+## Achievement
 
+Award Recipient – Data Science Contest, XPECTO'26
+IIT Mandi × Siemens Digital Industries Software
+
+This project was developed as part of the XPECTO'26 Data Science Contest and was recognized with an award among participating teams.
